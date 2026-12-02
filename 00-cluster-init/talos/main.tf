@@ -1,5 +1,5 @@
 terraform {
-  required_version = "1.17.2"
+  required_version = "1.17.3"
   required_providers {
     # see https://registry.terraform.io/providers/hashicorp/random
     random = {
